@@ -1,4 +1,4 @@
-Screenshots
+## Screenshots
 
 Project issues list:
 ![Redlime - project issues](https://github.com/tosher/Redlime/wiki/redlime_issues.png)
